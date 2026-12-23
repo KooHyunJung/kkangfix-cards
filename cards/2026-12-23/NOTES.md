@@ -3,6 +3,7 @@
 ## Gemini 시도 기록
 - 1차 10:04 KST: show()=false, isVisible=false, visibilityState=visible. 전송: 첫 클릭 후 user-query 미표시 → 재클릭으로 전송 성공. 43초 후 응답 "Are you signed in? ... can't create any" (로그아웃 상태, 이미지 생성 불가). 실패 알림 1회 발송.
 - 2차 10:23 KST: show()=true, isVisible=true, visibilityState=visible. 여전히 로그아웃(로그인 버튼 표시). 1회 클릭으로 전송 성공, 즉시 "can't create any" 응답 → 실패.
+- 3차 10:40 KST: show()=true, isVisible=true, visibilityState=visible. 여전히 로그아웃(로그인 버튼 표시) → 같은 거절이 확실해 전송 생략, 실패.
 
 ## 이슈 1 (1순위) 경제 kospi-chip-curb — 3장 (원인: 미 하원 법안 → 과정: 반도체주 급락·외국인 매도 → 결과)
 출처:
