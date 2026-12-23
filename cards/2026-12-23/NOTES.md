@@ -5,6 +5,7 @@
 - 2차 10:23 KST: show()=true, isVisible=true, visibilityState=visible. 여전히 로그아웃(로그인 버튼 표시). 1회 클릭으로 전송 성공, 즉시 "can't create any" 응답 → 실패.
 - 3차 10:40 KST: show()=true, isVisible=true, visibilityState=visible. 여전히 로그아웃(로그인 버튼 표시) → 같은 거절이 확실해 전송 생략, 실패.
 - 4차 10:56 KST: show()=true, isVisible=true, visibilityState=visible. 여전히 로그아웃 → 전송 생략, 실패.
+- 5차 11:12 KST: 내장 브라우저 도구 자체가 세션에서 사라짐(데스크톱 앱 연결 끊김 추정) → 시도 불가, 실패.
 
 ## 이슈 1 (1순위) 경제 kospi-chip-curb — 3장 (원인: 미 하원 법안 → 과정: 반도체주 급락·외국인 매도 → 결과)
 출처:
