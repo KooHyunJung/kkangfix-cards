@@ -39,3 +39,5 @@
 ## 예약 결과
 - choi-roh-944b: 2026-12-24 21:06 KST — https://app.metricool.com/planner/calendar?blogId=8479271&openWithPostUuid=-5724828438616456832
 - assembly-sunset-bills: 2026-12-24 21:26 KST — https://app.metricool.com/planner/calendar?blogId=8479271&openWithPostUuid=-5282584798519475415
+- 21:06 choi-roh-944b: 게시됨 https://www.instagram.com/p/DhVKgovDqhC/ (Metricool 상태 ERROR — "Instagram restricted activity on the account" 경고)
+- 21:13 assembly-sunset-bills: 사용자 요청("오늘은 여기까지")으로 임시저장 전환, 게시 안 함
