@@ -35,3 +35,7 @@
 1. [추천·생성] 직관적 상징 — 빈 의장석 위 모래가 거의 다 떨어진 모래시계: "Symbolic editorial illustration of a wide hourglass with glowing orange sand almost run out, standing alone on an empty parliament speaker's podium, rows of dark empty seats fading behind, clean graphic style, S" — 이유: '시한 임박'과 '멈춘 국회'를 동시에 표현
 2. 개념적 — 붉은 끈에 묶인 서류 8묶음 위를 지나는 거대한 시계 바늘: "Conceptual editorial illustration of eight bundled document stacks tied with string sinking into darkness while a giant clock hand sweeps above them, orange glow on the clock edge, minimal graphic style, S"
 3. 현장감 — 자정의 텅 빈 본회의장과 한 줄기 오렌지 조명: "Editorial illustration of an empty legislative chamber at midnight, rows of vacant seats, a single orange spotlight on the empty speaker's chair, cinematic wide angle, S"
+
+## 예약 결과
+- choi-roh-944b: 2026-12-24 21:06 KST — https://app.metricool.com/planner/calendar?blogId=8479271&openWithPostUuid=-5724828438616456832
+- assembly-sunset-bills: 2026-12-24 21:26 KST — https://app.metricool.com/planner/calendar?blogId=8479271&openWithPostUuid=-5282584798519475415
