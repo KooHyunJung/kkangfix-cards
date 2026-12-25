@@ -36,3 +36,7 @@
 1. [추천·생성] 직관적 상징 — 결혼반지 두 개와 아기 털신: "Symbolic editorial illustration of two simple wedding rings resting beside a tiny pair of knitted baby shoes on a dark velvet surface, soft warm glow, a single small orange heart-shaped light above them, clean minimal graphic style, S" — 이유: '결혼+임신' 겹경사를 한 장면에 담음
 2. 개념적 — 두 개의 빛줄기가 만나 작은 별 하나를 만드는 장면: "Conceptual editorial illustration of two ribbons of warm light curving through darkness and meeting to form one small glowing orange star, minimal graphic style, S"
 3. 현장감 — 조명 켜진 연습실에 놓인 댄스화와 아기 털신(뒷모습 없이 소품만): "Editorial illustration of an empty dance studio at night with a pair of sneakers and a tiny pair of knitted baby shoes side by side on the wooden floor under a single orange spotlight, cinematic, S"
+
+## 예약 결과
+- student-march: 2026-12-25 10:34 KST — https://app.metricool.com/planner/calendar?blogId=8479271&openWithPostUuid=-3945397150711264169
+- gabi-news: 2026-12-25 10:54 KST — https://app.metricool.com/planner/calendar?blogId=8479271&openWithPostUuid=1582704582151654620
