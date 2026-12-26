@@ -37,3 +37,5 @@
 3. 현장감 — 작은 맥줏집 무대의 스탠드업 뒷모습: "Editorial illustration of a comedian seen only from behind as a silhouette, standing at a microphone on a tiny pub stage facing a dim crowd, warm orange stage light, cinematic graphic style, S"
 
 ## 예약 결과
+- boc-sejong-question: 2026-12-27 07:53 KST, Metricool id 487418072 — https://app.metricool.com/planner/calendar?blogId=8479271&openWithPostUuid=8461861441595852831
+- kim-younghee-daesang: 2026-12-27 08:16 KST, Metricool id 487418084 — https://app.metricool.com/planner/calendar?blogId=8479271&openWithPostUuid=7069950437203397216
