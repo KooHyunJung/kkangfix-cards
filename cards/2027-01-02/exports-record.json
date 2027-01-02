@@ -1,0 +1,9 @@
+{
+  "category": "경제",
+  "slug": "exports-record",
+  "cover": {
+    "bg": "cards/2027-01-02/exports-record-bg.jpg",
+    "title": ["사상 처음 뚫었다", "[[수출 1조 달러]]."],
+    "subtitle": "반도체 혼자 절반 가까이..."
+  }
+}
